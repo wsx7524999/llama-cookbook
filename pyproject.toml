@@ -25,6 +25,11 @@ vllm = ["vllm"]
 tests = ["pytest-mock"]
 auditnlg = ["auditnlg"]
 langchain = ["langchain_openai", "langchain", "langchain_community"]
+mcp = ["mcp>=0.1.0"]
+
+[project.scripts]
+llama-privacy-cli = "llama_cookbook.cli:main"
+llama-mcp-server = "llama_cookbook.mcp_server:main"
 
 [project.urls]
 "Homepage" = "https://github.com/meta-llama/llama-cookbook"
