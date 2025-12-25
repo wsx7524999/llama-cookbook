@@ -1,0 +1,51 @@
+{
+  "app": {
+    "name": "Llama Privacy Agent",
+    "id": "llama-privacy-agent",
+    "version": "0.0.5.post1",
+    "type": "ai-assistant",
+    "provider": "Meta",
+    "privacy": {
+      "mode": "privacy-first",
+      "data_retention": "session-only",
+      "user_consent_required": true,
+      "data_processing": "local",
+      "telemetry": "opt-in"
+    },
+    "features": {
+      "content_filtering": true,
+      "pii_detection": true,
+      "safe_generation": true,
+      "audit_logging": true
+    },
+    "compliance": {
+      "gdpr": true,
+      "ccpa": true,
+      "coppa": false
+    },
+    "models": {
+      "supported": [
+        "llama-2-7b",
+        "llama-2-13b",
+        "llama-2-70b",
+        "llama-3-8b",
+        "llama-3-70b",
+        "llama-3.1-8b",
+        "llama-3.1-70b",
+        "llama-3.2",
+        "llama-3.3",
+        "llama-4-scout",
+        "llama-4-maverick"
+      ],
+      "default": "llama-3.1-8b"
+    }
+  },
+  "metadata": {
+    "description": "A privacy-focused AI assistant built on Meta's Llama models with comprehensive privacy controls and safety features",
+    "category": "AI & Machine Learning",
+    "tags": ["ai", "llama", "privacy", "assistant", "nlp"],
+    "license": "Meta Llama Community License",
+    "homepage": "https://github.com/meta-llama/llama-cookbook",
+    "support": "https://github.com/meta-llama/llama-cookbook/issues"
+  }
+}

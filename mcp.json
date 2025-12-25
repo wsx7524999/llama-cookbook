@@ -1,0 +1,20 @@
+{
+  "mcpServers": {
+    "llama-privacy-agent": {
+      "command": "python",
+      "args": ["-m", "llama_cookbook.mcp_server"],
+      "env": {
+        "LLAMA_MODEL_PATH": "${LLAMA_MODEL_PATH:-}",
+        "PRIVACY_MODE": "enabled"
+      },
+      "description": "Llama Privacy Agent - A privacy-focused AI assistant powered by Meta's Llama models",
+      "capabilities": {
+        "resources": true,
+        "tools": true,
+        "prompts": true
+      }
+    }
+  },
+  "version": "1.0.0",
+  "schema": "https://modelcontextprotocol.io/schema/v1"
+}
